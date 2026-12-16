@@ -1,0 +1,83 @@
+
+cb_func() called with 4 parameters:
+parameter 0: 'one'
+parameter 1: 'two'
+parameter 2: 'three'
+parameter 3: 'four'
+cb_func() called with 2 parameters:
+parameter 0: '1'
+parameter 1: '2'
+ret == 0
+backlog == 2147483647
+probe device is eth1
+probe device is lo
+4 configured bookmarks:
+  bookmark #1 (heimdal):
+    machine = ftp://ftp.pdc.kth.se:21
+    port = 21
+    login = anonymous
+    passive-mode = false
+    directory = /pub/heimdal/src
+    password = anonymous@
+      proxy host is localhost
+      proxy type is 1
+      proxy port is 21
+      got 4 hosts to exclude from proxying:
+        exclude localhost
+        exclude .localnet
+        exclude .aol.com
+        exclude .sf.net
+  bookmark #2 (gazonk):
+    machine = ssh://localhost
+    port = 18
+    login = joe
+    passive-mode = true
+    directory = /pub/dir with spaces/more
+    password = (null)
+      no proxy host is set, setting it to 'localhost'...
+      proxy host is localhost
+      proxy type is 0
+      proxy port is 21
+      got 2 hosts to exclude from proxying:
+        exclude localhost
+        exclude .localnet
+  bookmark #3 (ftp.du.se):
+    machine = ftp.du.se
+    port = 21
+    login = ftp
+    passive-mode = false
+    directory = (null)
+    password = (null)
+      no proxy host is set, setting it to 'localhost'...
+      proxy host is localhost
+      proxy type is 0
+      proxy port is 21
+      got 1 hosts to exclude from proxying:
+        exclude .com.net
+  bookmark #4 (baz):
+    machine = ssh://localhost
+    port = 21
+    login = baz
+    passive-mode = false
+    directory = (null)
+    password = (null)
+      no proxy host is set, setting it to 'localhost'...
+      proxy host is localhost
+      proxy type is 0
+      proxy port is 21
+      got 2 hosts to exclude from proxying:
+        exclude localhost
+        exclude .localnet
+delays are (3):
+ 356.7
+ 0.2
+ -47.11
+ask-quit == 3
+ask-quit-array[0] == 3
+ask-quit-array[1] == 1
+ask-quit-array[2] == 2
+ask-quit-array[3] == 2
+ask-quit-array[4] == 1
+ask-quit-array[5] == 1
+ask-quit-array[6] == 1
+ask-quit-array[7] == 2

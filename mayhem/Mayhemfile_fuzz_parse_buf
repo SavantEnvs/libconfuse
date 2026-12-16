@@ -1,0 +1,11 @@
+project: savantenvs/libconfuse
+target: fuzz_parse_buf
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_parse_buf
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_parse_buf/testsuite
